@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sweta10092007-ops.github.io/lokesh_study_hub/sitemap.xml
